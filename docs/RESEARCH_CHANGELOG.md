@@ -2,6 +2,14 @@
 
 Keep **newest first**. This is a succinct decision/change register, not a replacement for the detailed reports. All dates Pacific unless noted. Add links to the exact file(s) and direct external references where relevant.
 
+## 2026-11-30 — Local SEO service-page and GBP playbook
+
+**Status:** Public-source research; creator-reported rankings only, no client or provider trial.
+
+- Added [Local SEO playbook](LOCAL_SEO_PLAYBOOK_2026-11-30.md), with Sullevol case as recounted in [Sturm's matching video](https://www.youtube.com/watch?v=UOEJkmPtXns), [on-page checklist](https://edwardsturm.com/articles/on-page-seo-checklist/), additional episodes, Google ranking/policy references, site and GBP audit workflow, review and doorway safeguards, and independent measurement plan.
+- Original X post could not be reopened; no additional Sullevol SEO post verified. No screenshot or private data uploaded. No change to commercial strategy, pricing or next-step priorities.
+- Linked new report from README and AGENTS; corresponding research saved in spec-sites. Next test: authorized single-business pilot, with separate organic and Maps metrics.
+
 ## 2026-10-15 — First Placerville prospect, Keyword Planner interpretation and geo-grid query shortlist
 
 **Status:** Uploaded-keyword quantitative analysis + public-source business research; **no geogrid scan, owner conversation, locally verified volume or trial run**.
