@@ -31,6 +31,8 @@ The week-long demonstration concerns rankings. Completed jobs/revenue within a w
 
 ## Existing research and progress
 
+- **[Local SEO service-page and GBP playbook (Nov 30, 2026)](docs/LOCAL_SEO_PLAYBOOK_2026-11-30.md)** — sourced practitioner tactics, Google guardrails, complementary website audit and matched-grid pilot; reported rankings unverified, existing agency strategy unchanged.
+
 - [Project Context](docs/PROJECT_CONTEXT.md) — agency concept, customer avatar and initial geography.
 - [Business Model](docs/BUSINESS_MODEL.md) — initial pricing and contribution models.
 - [Outscraper Pilot](docs/OUTSCRAPER_PILOT.md) — actual 150-listing Concord/Vallejo export and 12-candidate shortlist.
