@@ -12,6 +12,10 @@ The owner wants `SomeCallMeMitch/gmb` to be the shared **durable knowledge base*
 
 Last updated: 2026-10-15 (Pacific). Repository: `SomeCallMeMitch/gmb`.
 
+## 2026-11-30 — Supplemental local SEO research
+
+Read [Local SEO service-page and GBP playbook](docs/LOCAL_SEO_PLAYBOOK_2026-11-30.md) for the Sullevol case as reported by Edward Sturm, additional first-party practitioner guidance, official Google policies and a proposed website/GBP checklist and measurement protocol. No independent case validation or actual pilot. Complementary service hypothesis only; existing provider, pricing, prospecting and trial direction unchanged.
+
 ## Latest direction — governs all earlier notes
 
 **The comprehensive agency-opportunity research is now completed and saved as [docs/DEEP_RESEARCH_REPORT.md](docs/DEEP_RESEARCH_REPORT.md). Read that report before taking action.** It was revised October 15 per the owner's instructions: do not assign an hourly dollar cost to founder time or include founder hours in CAC; track only out-of-pocket cash acquisition expenses for cash CAC, while tracking time separately as a capacity constraint. Prefer qualified prospects currently around **4th, 5th or 6th** for valuable Google Maps searches rather than already securely in the Top 3. Client retention is a core service responsibility: show owners ranking progress plus qualified calls, booked jobs and client-supplied revenue where available. Strong retention is a goal/hypothesis, not yet observed. Seven-day rank improvement does not prove seven-day incremental revenue.
